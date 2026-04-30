@@ -31,6 +31,7 @@ This occurs because only one image, `image0.bmp`, is included in the repository.
 **Requirements:**
 * The image must be an appropriate size to fit on the display.
 * The display resolution and the size of the existing `image0.bmp` (181 x 198) should be taken into account.
+* Must not be a copy of `image0.bmp`. It should be some other appropriate image.
 
 While adding the file allows the code to compile, you must modify the source to display it. First, declare the image in `include/vid.h`. It should look similar to the existing declaration:
 
@@ -82,6 +83,8 @@ Ensure the following files contain your modified code and are pushed to your rep
 **Proof of Work:**
 Run your program and type four different strings into the console. Take a screenshot of the QEMU display showing the two images, the corrected `kprintf` output, and your typed strings. Place this screenshot in the `assets/` directory.
 
+Your output should look something like this:
+![Screen capture of QEMU session with code modifications listed above](assets/qemu_screenshot.png)
 Once finished:
 1.  **Commit and push** your changes to GitHub.
 2.  Submit the assignment via **Gradescope**.
